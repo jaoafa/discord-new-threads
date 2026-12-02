@@ -1,5 +1,10 @@
 {
-  "extends": [
-    "github>book000/templates//renovate/base"
+  "extends": ["github>book000/templates//renovate/base"],
+  "packageRules": [
+    {
+      "description": "@sapphire/shapeshift 6 は ESM 専用で CommonJS の型チェック (TS1479) が通らないため 5 系に留める",
+      "matchPackageNames": ["@sapphire/shapeshift"],
+      "allowedVersions": "<6"
+    }
   ]
 }
