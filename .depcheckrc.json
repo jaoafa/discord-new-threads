@@ -1,10 +1,6 @@
 {
   "ignores": [
     "@types/node",
-    "npm-run-all2",
-    "eslint-config-standard",
-    "eslint-plugin-import",
-    "eslint-plugin-n",
-    "eslint-plugin-promise"
+    "npm-run-all2"
   ]
 }
