@@ -27,7 +27,7 @@
   },
   "devDependencies": {
     "@book000/eslint-config": "1.18.17",
-    "@book000/node-utils": "1.27.20",
+    "@book000/node-utils": "1.27.21",
     "@types/node": "26.6.12",
     "discord.js": "14.28.1",
     "eslint": "10.17.0",
